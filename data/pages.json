@@ -322,5 +322,27 @@
     "section": "gems",
     "series_id": "ruby-series",
     "order": 102
+  },
+  {
+    "id": "PAGE-ARTICLE-SAPPHIRE-012101",
+    "article_id": "ARTICLE-SAPPHIRE-012101",
+    "title_cn": "藍寶石是什麼 · 從無色剛玉到一抹深藍",
+    "title_en": "What Is Sapphire? · From Colorless Corundum to a Deep Blue",
+    "url": "sapphire-101.html",
+    "type": "article",
+    "section": "gems",
+    "series_id": "sapphire-series",
+    "order": 101
+  },
+  {
+    "id": "PAGE-ARTICLE-SAPPHIRE-012102",
+    "article_id": "ARTICLE-SAPPHIRE-012102",
+    "title_cn": "藍寶石不只藍色 · 剛玉家族的繽紛色彩",
+    "title_en": "Sapphire Is More Than Blue · The Many Colors of Corundum",
+    "url": "sapphire-102.html",
+    "type": "article",
+    "section": "gems",
+    "series_id": "sapphire-series",
+    "order": 102
   }
 ]
