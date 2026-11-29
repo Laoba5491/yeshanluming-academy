@@ -449,5 +449,29 @@
     "url": "sapphire-102.html",
     "image": "assets/images/sapphire-series-header.png",
     "status": "ACTIVE"
+  },
+  {
+    "id": "ARTICLE-SAPPHIRE-012103",
+    "type": "article_node",
+    "title_cn": "帕帕拉恰藍寶石 · 迷人的粉橙色為什麼會有自己獨特的名字",
+    "title_en": "Padparadscha Sapphire · Why This Captivating Blend of Pink and Orange Has a Name of Its Own",
+    "series_id": "SERIES-SAPPHIRE",
+    "section": "寶石世界",
+    "order": 103,
+    "url": "sapphire-103.html",
+    "image": "assets/images/sapphire-series-header.png",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "ARTICLE-SAPPHIRE-012104",
+    "type": "article_node",
+    "title_cn": "怎樣挑選一顆藍寶石 · 看顏色、淨度與切工",
+    "title_en": "How to Choose a Sapphire · Evaluating Color, Clarity, and Cut",
+    "series_id": "SERIES-SAPPHIRE",
+    "section": "寶石世界",
+    "order": 104,
+    "url": "sapphire-104.html",
+    "image": "assets/images/sapphire-series-header.png",
+    "status": "ACTIVE"
   }
 ]

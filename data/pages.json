@@ -344,5 +344,27 @@
     "section": "gems",
     "series_id": "sapphire-series",
     "order": 102
+  },
+  {
+    "id": "PAGE-ARTICLE-SAPPHIRE-012103",
+    "article_id": "ARTICLE-SAPPHIRE-012103",
+    "title_cn": "帕帕拉恰藍寶石 · 迷人的粉橙色為什麼會有自己獨特的名字",
+    "title_en": "Padparadscha Sapphire · Why This Captivating Blend of Pink and Orange Has a Name of Its Own",
+    "url": "sapphire-103.html",
+    "type": "article",
+    "section": "gems",
+    "series_id": "sapphire-series",
+    "order": 103
+  },
+  {
+    "id": "PAGE-ARTICLE-SAPPHIRE-012104",
+    "article_id": "ARTICLE-SAPPHIRE-012104",
+    "title_cn": "怎樣挑選一顆藍寶石 · 看顏色、淨度與切工",
+    "title_en": "How to Choose a Sapphire · Evaluating Color, Clarity, and Cut",
+    "url": "sapphire-104.html",
+    "type": "article",
+    "section": "gems",
+    "series_id": "sapphire-series",
+    "order": 104
   }
 ]
