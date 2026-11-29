@@ -366,5 +366,27 @@
     "section": "gems",
     "series_id": "sapphire-series",
     "order": 104
+  },
+  {
+    "id": "PAGE-ARTICLE-SAPPHIRE-012105",
+    "article_id": "ARTICLE-SAPPHIRE-012105",
+    "title_cn": "顯微鏡下的藍寶石 · 絲絹、色帶與生長紋",
+    "title_en": "Sapphire under the Microscope · Silk, Color Zoning, and Growth Lines",
+    "url": "sapphire-105.html",
+    "type": "article",
+    "section": "gems",
+    "series_id": "sapphire-series",
+    "order": 105
+  },
+  {
+    "id": "PAGE-ARTICLE-SAPPHIRE-012106",
+    "article_id": "ARTICLE-SAPPHIRE-012106",
+    "title_cn": "星光藍寶石 · 星芒為何追著光走",
+    "title_en": "Star Sapphire · Why the Star Follows the Light",
+    "url": "sapphire-106.html",
+    "type": "article",
+    "section": "gems",
+    "series_id": "sapphire-series",
+    "order": 106
   }
 ]
