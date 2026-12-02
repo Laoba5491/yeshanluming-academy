@@ -388,5 +388,27 @@
     "section": "gems",
     "series_id": "sapphire-series",
     "order": 106
+  },
+  {
+    "id": "PAGE-ARTICLE-CHINESE-HISTORY-STORIES-001",
+    "article_id": "ARTICLE-CHINESE-HISTORY-STORIES-001",
+    "title_cn": "盤古開天·混沌初分天地生",
+    "title_en": "Pangu Parts Heaven and Earth · A World Emerges from Chaos",
+    "url": "chinese-history-001.html",
+    "type": "article",
+    "section": "china-history",
+    "series_id": "chinese-history-stories",
+    "order": 1
+  },
+  {
+    "id": "PAGE-ARTICLE-CHINESE-HISTORY-STORIES-002",
+    "article_id": "ARTICLE-CHINESE-HISTORY-STORIES-002",
+    "title_cn": "女媧補天·人間第一場大災難",
+    "title_en": "Nüwa Mends the Sky · The World’s First Great Calamity",
+    "url": "chinese-history-002.html",
+    "type": "article",
+    "section": "china-history",
+    "series_id": "chinese-history-stories",
+    "order": 2
   }
 ]

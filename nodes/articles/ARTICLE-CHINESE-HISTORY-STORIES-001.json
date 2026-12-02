@@ -1,0 +1,12 @@
+{
+  "id": "ARTICLE-CHINESE-HISTORY-STORIES-001",
+  "type": "article_node",
+  "title_cn": "盤古開天·混沌初分天地生",
+  "title_en": "Pangu Parts Heaven and Earth · A World Emerges from Chaos",
+  "series_id": "SERIES-CHINESE-HISTORY-STORIES",
+  "section": "中國歷史回顧",
+  "order": 1,
+  "url": "chinese-history-001.html",
+  "image": "assets/images/history-origins-header.webp",
+  "status": "ACTIVE"
+}
