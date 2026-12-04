@@ -521,5 +521,29 @@
     "url": "chinese-history-002.html",
     "image": "assets/images/history-origins-header.webp",
     "status": "ACTIVE"
+  },
+  {
+    "id": "ARTICLE-CHINESE-HISTORY-STORIES-003",
+    "type": "article_node",
+    "title_cn": "女媧造人·人從哪裡來？",
+    "title_en": "Nuwa Creates Humanity · Where Did We Come From?",
+    "series_id": "SERIES-CHINESE-HISTORY-STORIES",
+    "section": "中國歷史回顧",
+    "order": 3,
+    "url": "chinese-history-003.html",
+    "image": "assets/images/history-origins-header.webp",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "ARTICLE-CHINESE-HISTORY-STORIES-004",
+    "type": "article_node",
+    "title_cn": "燧人氏取火·從天火到人間的火",
+    "title_en": "Suiren Makes Fire · From Heaven’s Fire to Fire in Human Hands",
+    "series_id": "SERIES-CHINESE-HISTORY-STORIES",
+    "section": "中國歷史回顧",
+    "order": 4,
+    "url": "chinese-history-004.html",
+    "image": "assets/images/history-origins-header.webp",
+    "status": "ACTIVE"
   }
 ]
