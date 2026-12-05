@@ -432,5 +432,27 @@
     "section": "china-history",
     "series_id": "chinese-history-stories",
     "order": 4
+  },
+  {
+    "id": "PAGE-ARTICLE-CHINESE-LIQUOR-CULTURE-01",
+    "article_id": "ARTICLE-CHINESE-LIQUOR-CULTURE-01",
+    "title_cn": "中國酒魂·千年香氣孕育的文化與詩意",
+    "title_en": "The Soul of Chinese Liquor · Culture and Poetry Born of a Thousand Years of Fragrance",
+    "url": "chinese-liquor-01.html",
+    "type": "article",
+    "section": "china-history",
+    "series_id": "chinese-liquor-culture",
+    "order": 1
+  },
+  {
+    "id": "PAGE-ARTICLE-CHINESE-LIQUOR-CULTURE-02",
+    "article_id": "ARTICLE-CHINESE-LIQUOR-CULTURE-02",
+    "title_cn": "汾酒·清香天下的千年古韻",
+    "title_en": "Fenjiu · A Thousand Years of Light Aroma, Renowned Across China",
+    "url": "chinese-liquor-02.html",
+    "type": "article",
+    "section": "china-history",
+    "series_id": "chinese-liquor-culture",
+    "order": 2
   }
 ]
