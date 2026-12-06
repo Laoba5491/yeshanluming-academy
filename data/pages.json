@@ -454,5 +454,27 @@
     "section": "china-history",
     "series_id": "chinese-liquor-culture",
     "order": 2
+  },
+  {
+    "id": "PAGE-ARTICLE-EMERALD-01",
+    "article_id": "ARTICLE-EMERALD-01",
+    "title_cn": "什麼是祖母綠·從那一抹綠色說起",
+    "title_en": "What Is an Emerald? · It Begins with a Shade of Green",
+    "url": "emerald-01.html",
+    "type": "article",
+    "section": "gems",
+    "series_id": "emerald-series",
+    "order": 1
+  },
+  {
+    "id": "PAGE-ARTICLE-EMERALD-02",
+    "article_id": "ARTICLE-EMERALD-02",
+    "title_cn": "祖母綠的誕生·地殼中的綠色奇蹟",
+    "title_en": "The Birth of an Emerald · A Green Miracle in the Earth’s Crust",
+    "url": "emerald-02.html",
+    "type": "article",
+    "section": "gems",
+    "series_id": "emerald-series",
+    "order": 2
   }
 ]
